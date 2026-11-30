@@ -2,7 +2,7 @@
 
 Static site served by GitHub Pages at https://www.chameleonlabs.app. Plain HTML and CSS, no build step: edit a page and push.
 
-- Pages live at the repo root (`about.html` is served at `/about`).
+- Pages live at the repo root (`faqs.html` is served at `/faqs`).
 - `home.html` redirects to `/`, because the old Squarespace site also answered at `/home`.
 - `CNAME` sets the custom domain. Keep it.
 
